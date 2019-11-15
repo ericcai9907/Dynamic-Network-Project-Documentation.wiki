@@ -18,3 +18,24 @@ Look into access points
 Look at using things like images streams and the degradation and its relation to hops, nodes,
 
 Transport layer Quic by google protocol 
+
+## Meeting Notes - Meeting with Davide 11/13/19
+Sphinx - python documentation website
+
+Github.io or Github
+
+Keep Running documentation
+
+Look into dynamic mesh and specific metrics 
+
+Real-time distributed task management in dynamic networks involving drones.
+Problem is drone networks; heavy tasks/ etc on drone heavy computation use or over use of power 
+Moving these calculations to other nodes that can be used
+How to decide which nodes/other device to offload
+Reactive solution -> what works works, what doesnt find new 
+Problems - patterns that repeat due to geospatial correlations
+Servers / access points dont move much
+Might want to remember edge servers for considerations
+In certain situations: compute locally
+HYDRA - middleware that is trying to embed the interaction with the drone itself with the software of the task offloading 
+Opportunistic offloading
