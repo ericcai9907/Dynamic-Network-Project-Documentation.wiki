@@ -1,6 +1,6 @@
 ## Mesh Networking - Notes 11/11
 
-Mesh Networks: 
+### Mesh Networks: 
 
 Characteristics:
 
@@ -55,7 +55,7 @@ Protocol overhead (existing messages)
 Requires a minimum # of nodes
 
 
-Ad-Hoc Networks:
+### Ad-Hoc Networks:
 
 Characteristics:
 
