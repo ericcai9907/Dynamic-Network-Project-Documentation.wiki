@@ -48,3 +48,45 @@ In certain situations: compute locally
 
 HYDRA - middleware that is trying to embed the interaction with the drone itself with the software of the task offloading 
 Opportunistic offloading
+
+## Meeting Notes- Meeting with Davide 11/8/19
+
+Notes 11/8
+
+Mesh Network (WiFi - Wireless)
+
+Characteristics
+
+Applications
+
+Failure Tolerance
+
+Efficiency
+
+Limit Usability
+
+“Hybrid solution in which everyone is physically connected done through some fashion”
+
+Todo: Presentation on Wireless Mesh Networks and how B.A.T.M.A.N operates
+
+Frequency Division Multiplexing, Wi-Fi 2.4 GHz
+
+Time Division Multiplexing
+
+Maximum Transmission Unit (MTU)
+
+1 packet ~ 1500 B
+
+10 Hz
+
+Multi-cast
+
+Uni-cast
+
+Broadcast
+
+Alternative Protocols
+
+Physical Point of View
+
+Static “wired” → shouldn’t be a problem
