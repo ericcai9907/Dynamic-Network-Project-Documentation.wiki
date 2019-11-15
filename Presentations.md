@@ -4,7 +4,6 @@
 
 ### Preview
 <img src="https://github.com/ericcai9907/Dynamic-Network-Project-Documentation/blob/master/Presentations/meshnetpreview1.JPG" width ="370" height="240">
-
 <img src="https://github.com/ericcai9907/Dynamic-Network-Project-Documentation/blob/master/Presentations/meshnetpreview2.JPG" width ="370" height="240">
 
 ### Full Presentation
