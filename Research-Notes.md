@@ -98,3 +98,7 @@ Capacity (bandwidth of each node)
 Memory of node
 
 Routing protocol
+
+## Dynamic Mesh and Metrics
+
+Coming soon
