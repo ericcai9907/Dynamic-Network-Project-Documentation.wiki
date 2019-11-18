@@ -2,7 +2,17 @@
 
 ### Mesh Networks
 
+Wireless Mesh Networks Design - a survey 
+
 ### Mesh Routing
+
+Open-Mesh.net BATMAN documentation
+
+Real-world Performance of Current Proactive
+Multi-hop Mesh Protocols
+
+A simple pragmatic approach to mesh routing using
+BATMAN
 
 
 
