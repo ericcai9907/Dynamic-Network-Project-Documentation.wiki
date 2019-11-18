@@ -101,4 +101,10 @@ Routing protocol
 
 ## Dynamic Mesh and Metrics
 
-Coming soon
+Different forms of multiplexing (FDM vs TDM or something in between)
+
+Different Numbers of Channels(Multi channel vs singular channel)
+
+What works best for our choice of routing algorithm
+
+What works best for our choice of mesh network design 
