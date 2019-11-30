@@ -211,6 +211,8 @@ N1 > N2, ΠR(N1) < ΠR(N2) (5.10.2)
 
 [2] B. Sliwa, S. Falten, and C. Wietfeld, “Performance evaluation and optimization of B.A.T.M.A.N. v routing for aerial and ground-based mobile ad-hoc networks,” IEEE Veh. Technol. Conf., vol. 2019-April, pp. 1–7, 2019.
 
+<img src="https://github.com/ericcai9907/Dynamic-Network-Project-Documentation/blob/master/Presentations_Pics/pic1.png" width ="370" height="240">
+
 Simulation parameter in the study
 
 Overview of the field test scenario and its representation within the OMNeT++ simulator for the validation.
