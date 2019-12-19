@@ -110,3 +110,20 @@ try test where we have one node moving in a straight line in set distance
 have another node at halfway point and see how network reacts
 
 ## Meeting Notes with Davide 11/22/19
+- use a rope/ethernet cable to measure distance to yield fixed interval (when testing ranges) 
+- Iperf us limited, write own application 
+- transfer different type of data over pics to see/analyze ranges, speeds, etc METRICS
+- use antennas -> support Ad-hoc mode
+- Iperf flag, usually pushes as much as possible 
+- improve results next time ; iperf -t 120; -i 1
+- ~ 50 m is the are of focus
+- Jan 15th UROP response => funds
+- Fix scales for the graphs 
+   - assume no interference from other networks etc
+- Focus on static test results ( turn wifi off, no interference)
+- leave for ~ 120 secs
+- Python utility that runs iperf computes mean, std dev, for each measurement 
+- Wi-fi antennas that support ad-hoc 
+- amplify strength, 5 GHz vs 2.4 GHz 
+- Report show results what you've done 
+
