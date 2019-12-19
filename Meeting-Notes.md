@@ -93,3 +93,20 @@ HYDRA - middleware that is trying to embed the interaction with the drone itself
 Opportunistic offloading
 
 ## Meeting Notes with Davide 11/22/19
+
+Ideas for testing: 
+use Iperf, move 5 steps, records GPS coords, record Iperf reading/throughput
+-take static tests -> no interference
+-take moving tests -> simulated aerial interference
+
+-Run multiple tests (samples)
+[19] on sliwa article (raw data) 
+
+Iperf - decide how much data to send thru the network
+Use batman - traceroute
+
+Use line of sight tests 
+try test where we have one node moving in a straight line in set distance
+have another node at halfway point and see how network reacts
+
+## Meeting Notes with Davide 11/22/19
