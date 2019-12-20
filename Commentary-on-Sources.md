@@ -40,99 +40,24 @@ Mathematical modeling of dynamic ad hoc networks
 
 Routing overhead v. node mobility
 
-M: node mobility
-
-Ω: routing overhead
-
-M1 > M2, ΩP(M1) > ΩP(M2) (5.1.1)
-
-M1 > M2, ΩR(M1) > ΩR(M2) (5.1.2)
-
-M > Mthreshold, ΩP(M) > ΩR(M) ≥ 0  (5.1.3)
-
-
 End-to-end delay v. node mobility
 
-M: node mobility
-
-D: end-to-end delay					
-
-M1 > M2, DP(M1) > DP(M2) (5.2.1)
-
-M1 > M2, DR(M1) > DR(M2)  (5.2.2)
-
-M > Mthreshold, DP(M) > DR(M) ≥ 0 (5.2.3)
-
 Percentage of package loss v. node mobility
 
-M: node mobility
-
-L: percentage of package loss
-
-M1 > M2, LP(M1) > LP(M2) (5.3.1)		
-
-M1 > M2, LR(M1) > LR(M2) (5.3.2)
-
-M > Mthreshold, LP(M) > LR(M) > 0 (5.3.3) 
-
 Percentage of package loss v. node mobility
-
-M: node mobility
-
-Π: percentage of optimal routes	 	 	 		
-
-M1 > M2, ΠP(M1) < ΠP(M2) (5.4.1)
-
-M1 > M2, ΠR(M1) < ΠR(M2) (5.4.2)
-
-ΠP(M ) > ΠR(M) (5.5.1)
 
 Percentage of package loss v. number of nodes
 
-N: number of nodes
-
-Ω: routing overhead
-
-N1 > N2, ΩP(N1) > ΩP(N2) (5.6.1)
-
-N1 > N2, ΩR(N1) > ΩR(N2) (5.6.2)
-
-ΩP(M, N) ≥ ΩR(M, N) (5.7.1)
 
 End-to-end delay v. number of nodes
 
-N: number of nodes
-
-D: end-to-end delay
-
-N1 > N2, DP(N1) > DP(N2) (5.8.1)
-
-N1 > N2, DR(N1) > DR(N2) (5.8.2)
-
 Percentage of package loss v. number of nodes
-
-N: number of nodes
-
-L: percentage of package loss
-
-N1 > N2, LP(N1) > LP(N2) (5.9.1)
-
-N1 > N2, LR(N1) > LR(N2) (5.9.2)
-
 
 Percentage of optimal routes v. number of nodes
 
-N: number of nodes
-
-Π: percentage of optimal routes
-
-N1 > N2, ΠP(N1) < ΠP(N2) (5.10.1)
-
-N1 > N2, ΠR(N1) < ΠR(N2) (5.10.2)
 
 [2] B. Sliwa, S. Falten, and C. Wietfeld, “Performance evaluation and optimization of B.A.T.M.A.N. v routing for aerial and ground-based mobile ad-hoc networks,” IEEE Veh. Technol. Conf., vol. 2019-April, pp. 1–7, 2019.
 
-<img src="https://github.com/ericcai9907/Dynamic-Network-Project-Documentation/blob/master/Presentations_Pics/pic1.png" width ="370" height="240">
 
 Simulation parameter in the study
 
