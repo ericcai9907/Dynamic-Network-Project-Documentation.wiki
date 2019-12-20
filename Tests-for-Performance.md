@@ -74,6 +74,6 @@ Bandwidth versus Distance
 
 This is the test results from the tests that were conducted in a no interference manner. The tests were done in a line of sight manner and the Iperf results were taken every 10 steps from the last point. At every point the Raspberry Pi was gently shaken to mimic aerial interference.
 
-Summary and Results
+Summary and Conclusions
 
 These tests were rather rudimentary and not the most accurate but from the collected data there are some conclusions that can be made. For example, the range of interest for the effective distance seems to be between 0 and approximately 50 to 60 meters for both the Static Node Test and the Aerial Node Test. There is a sharp decrease in the bandwidth of the node after the first 70 to 80 meters. From the graphs and data it appears that the network performed better during simulated aerial interference than for the static node. At the 130.43 meter mark, the results for the bandwidth were 1.45 kbits/sec and 1.38 kbits/sec for the static node test and aerial node test respectively. From this metric, we know that 130.43 meters is still within the one-hop distance for the BATMAN adv routing protocol but it is not necessarily a useful distance. This helps us to conclude that approximately 130 meters is the maximum range for one hop routing for BATMAN adv implemented on Raspberry Pi's without supplemental enhancers like a WiFi Antenna or Adapter. 
