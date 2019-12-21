@@ -24,9 +24,9 @@ Week 5 : Configured BATMAN routing static mesh network and proved communication 
 
 Week 6-7: Research into more dynamic configurations and their respective metrics for efficiency and tolerance
 
-### Upcoming Tasks:
-
 Week 8-10: Implementation of a multi-gateway static mesh network as a foundation towards creation of a dynamic version
+
+### Upcoming Tasks:
 
 **Winter Quarter:**
 
