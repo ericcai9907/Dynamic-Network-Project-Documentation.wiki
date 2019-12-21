@@ -265,14 +265,14 @@ RF frequency is identical in each slot, but each slot is still capable of carryi
 
 ### FIGURES
 
-<img src="https://github.com/ericcai9907/Dynamic-Network-Project-Documentation/blob/master/Presentation-Pics/setup1.JPG" width ="370" height="240">
+<img src="https://github.com/ericcai9907/Dynamic-Network-Project-Documentation/blob/master/Presentation_Pics/setup1.JPG" width ="370" height="240">
 
-<img src="https://github.com/ericcai9907/Dynamic-Network-Project-Documentation/blob/master/Presentation-Pics/results1.JPG" width ="370" height="240">
+<img src="https://github.com/ericcai9907/Dynamic-Network-Project-Documentation/blob/master/Presentation_Pics/results1.JPG" width ="370" height="240">
 
-<img src="https://github.com/ericcai9907/Dynamic-Network-Project-Documentation/blob/master/Presentation-Pics/results1-2.JPG" width ="370" height="240">
+<img src="https://github.com/ericcai9907/Dynamic-Network-Project-Documentation/blob/master/Presentation_Pics/results1-2.JPG" width ="370" height="240">
 
-<img src="https://github.com/ericcai9907/Dynamic-Network-Project-Documentation/blob/master/Presentation-Pics/setup2.JPG" width ="370" height="240">
+<img src="https://github.com/ericcai9907/Dynamic-Network-Project-Documentation/blob/master/Presentation_Pics/setup2.JPG" width ="370" height="240">
 
-<img src="https://github.com/ericcai9907/Dynamic-Network-Project-Documentation/blob/master/Presentation-Pics/setup2-1.JPG" width ="370" height="240">
+<img src="https://github.com/ericcai9907/Dynamic-Network-Project-Documentation/blob/master/Presentation_Pics/setup2-1.JPG" width ="370" height="240">
 
-<img src="https://github.com/ericcai9907/Dynamic-Network-Project-Documentation/blob/master/Presentation-Pics/results2.JPG" width ="370" height="240">
+<img src="https://github.com/ericcai9907/Dynamic-Network-Project-Documentation/blob/master/Presentation_Pics/results2.JPG" width ="370" height="240">
