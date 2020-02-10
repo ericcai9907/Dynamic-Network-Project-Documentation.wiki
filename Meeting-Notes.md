@@ -198,9 +198,40 @@ look into antennas: ad-hoc enabled for wifi
 ## Meeting Notes - Meeting with  Davide 1/23/20
 - What Protocols are better than TCP
 - Real-Time TCP Protocols
--- looking to do better than TCP in terms of transmission for long distances 
--- parameters, flow control, etc
--- look into issues for end connection/reconnect later
----- 
+* looking to do better than TCP in terms of transmission for long distances 
+* parameters, flow control, etc
+* look into issues for end connection/reconnect later
+* time limits for packets/buffer flushing etc
+* smart segmentation
+- look for other connection protocols if not QUIC
 
+Flask python library : Http protocol to submit requests to server using REST API
+
+Real time transport protocol/ real time control protocol
+
+Replication is used for internet real time applications
+
+Use InfluxDB and find out how to dump information from one device to another hosting the database
+
+Look into getting the synchronization of the clocks on the devices in the network
+-- microsecond accuracy rather than nanosecond
+ 
 ## Meeting Notes - Meeting with  Davide 2/6/20
+
+- Nodes within range -> out of range ; 0-255 draft
+- rewrite code in c++ -> python wrapper, RUDP API
+- create tests to see performance results
+- overall trans. wit interference and transmission attempts
+- small LCD able to give power with power bank
+- cheap keyboard + mouse combo with usb key and wireless
+- send doc to Davide
+- always report findings, why things work etc
+
+Dylan/ Haowei
+
+- try different ranges 5m,10m,15m etc
+- try different channels (FREQ)
+- How to sync computers -> document everything
+
+
+-PIP Freeze for dependencies
