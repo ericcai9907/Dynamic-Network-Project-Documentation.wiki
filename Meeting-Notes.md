@@ -130,30 +130,77 @@ have another node at halfway point and see how network reacts
 ## Meeting Notes - Meeting with Professor Levorato and Davide 1/8/20
 
 MOVE AWAY FROM IPERF AND TOWARDS TIMESTAMPED PICTURE/ TEXT BASED DATA PACKETS
+
 VARIANCE OF DELAY,
+
 AUTOMATION OF PICTURES SENDING AND FIND MEANS AND AVERAGES
 
 1 COLLECTION POINT TOPOLOGY 
+
 CONGESTION DUE TO MULTIPLE DEVICES 
+
 - ONE COLLECTION POINT CONNECTED TO DISPLAY DEVICE THROUGH ETHERNET
 
 ADAPTIVE PROTOCOLS TO INFORMATION FLOW 
 
 
 METRICS:
+
 PICTURES
+
 APPLICATION LAYER
+
 CONNECTIVITY - WHICH PIPELINES ARE ACTIVE 
+
 DELAY 
+
 GPS COORDINATION 
 
 SIMPLE GUI
+
 SELF UPDATING GRAPHS -> GRAFANA 
+
 DISPLAY PICTURES 
+
 HIGHLIGHTED ROUTES - IN THE APPLICATION 
 
 TWO PROJECTS:
+
 ONE PROJECT WITH GRAFANA AND MONGODB -> VISUALIZE GRAPHS ON GUI
 
 AD HOC NETWORK PROJECT
 
+
+## Meeting Notes - Meeting with Davide 1/16/20
+
+- Wifi analyzer app -> show 2.4 and 5.0 GHz channel usage to detect interference when testing network
+
+- Make application layer ack when testing; get the roundabout time rather than time after packet received
+
+Code:
+
+t1
+
+s.send(pic) # TCP BLOCKING
+
+t2 -> get t2-t1
+
+s.recv()
+
+t6 -> get t6-t1
+
+Next week:
+
+GRAFANA, MONGODB, QUIC
+
+look into antennas: ad-hoc enabled for wifi
+
+## Meeting Notes - Meeting with  Davide 1/23/20
+- What Protocols are better than TCP
+- Real-Time TCP Protocols
+-- looking to do better than TCP in terms of transmission for long distances 
+-- parameters, flow control, etc
+-- look into issues for end connection/reconnect later
+---- 
+
+## Meeting Notes - Meeting with  Davide 2/6/20
