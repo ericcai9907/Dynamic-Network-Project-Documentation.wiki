@@ -1,0 +1,4 @@
+1. Bova, T., Krivoruchka T., “Reliable UDP Protocol”, RFC 2026, Cisco Systems, February 1999
+2. Tuong Le et al., "Reliable User Datagram Protocol for airborne network," MILCOM 2009 - 2009 IEEE Military Communications Conference, Boston, MA, 2009, pp. 1-6.
+3. J. Fang and M. Liu, "Design and Implementation of Embedded RUDP," 2011 Second International Conference on Networking and Distributed Computing, Beijing, 2011, pp. 7-9.
+4. A. O. F. Atya and Jilong Kuang, "RUFC: A flexible framework for reliable UDP with flow control," 8th International Conference for Internet Technology and Secured Transactions (ICITST-2013), London, 2013, pp. 276-281.
