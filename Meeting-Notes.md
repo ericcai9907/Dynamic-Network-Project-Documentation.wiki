@@ -216,7 +216,7 @@ Use InfluxDB and find out how to dump information from one device to another hos
 Look into getting the synchronization of the clocks on the devices in the network
 -- microsecond accuracy rather than nanosecond
  
-## Meeting Notes - Meeting with  Davide 2/27/20
+## Meeting Notes - Meeting with  Davide 2/6/20
 
 - Nodes within range -> out of range ; 0-255 draft
 - rewrite code in c++ -> python wrapper, RUDP API
@@ -236,7 +236,7 @@ Dylan/ Haowei
 
 -PIP Freeze for dependencies
 
-## Meeting Notes - Meeting with  Davide 2/6/20
+## Meeting Notes - Meeting with  Davide 2/27/20
 Meeting notes
 
 Testing
