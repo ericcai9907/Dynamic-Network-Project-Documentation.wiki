@@ -216,7 +216,7 @@ Use InfluxDB and find out how to dump information from one device to another hos
 Look into getting the synchronization of the clocks on the devices in the network
 -- microsecond accuracy rather than nanosecond
  
-## Meeting Notes - Meeting with  Davide 2/6/20
+## Meeting Notes - Meeting with  Davide 2/27/20
 
 - Nodes within range -> out of range ; 0-255 draft
 - rewrite code in c++ -> python wrapper, RUDP API
@@ -235,3 +235,40 @@ Dylan/ Haowei
 
 
 -PIP Freeze for dependencies
+
+## Meeting Notes - Meeting with  Davide 2/6/20
+Meeting notes
+
+Testing
+
+1 hop Test until connection fails
+
+Multihop 
+invariant measure is the node in the middle 
+
+Different distances but always have node in the middle
+Ie, 30-30, 40-40 etc
+
+Keep track of different metrics as well
+
+Rtt
+
+Retransmissions
+
+Congestion window 
+
+Acks
+
+Network ss command linux -> parse it TCP
+
+-	Retransmissions 
+
+-	Congestion window 
+
+-	Log the sequence numbers (acked packets) (RUDP)
+
+Try to do all metrics that TCP has in ss with RUDP
+
+Get 2d Plot in grafana with points moving (gps coords)
+
+
