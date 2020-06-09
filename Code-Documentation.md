@@ -8,6 +8,9 @@ Documentation for detailed steps about how to install InfluxDB and Grafana can b
 
 Documentation for detailed steps about configuring data displays in Grafana can be found [here](https://github.com/ericcai9907/Dynamic-Network-Project-Documentation/blob/master/Code%20Documentation/Setups/Configure%20Visualization%20Panel%20for%20Grafana_%20Plotly%203D%20Scatterplot.pdf).
 
+## Scripts for InfluxDB/Grafana
+Test Scripts and Proof of Concept Scripts for InfluxDB data generation and display can be found here[here](https://github.com/ericcai9907/Dynamic-Network-Project-Documentation/tree/master/Code%20Documentation/Data%20Visualization).
+
 # Python
 
 ## TCP
