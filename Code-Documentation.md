@@ -11,9 +11,16 @@ Documentation for detailed steps about configuring data displays in Grafana can 
 # Python
 
 ## TCP
-
+The Code for the TCP data transfer can be found [here](https://github.com/ericcai9907/Dynamic-Network-Project-Documentation/tree/master/Code%20Documentation/Python%20TCP).
 
 ## RUDP
+The Code for the RUDP data transfer can be found [here](https://github.com/ericcai9907/Dynamic-Network-Project-Documentation/tree/master/Code%20Documentation/Python%20RUDP).
 
 # C++ 
+The code for a C++ implementation can be found [here](https://github.com/ericcai9907/Dynamic-Network-Project-Documentation/tree/master/Code%20Documentation/C%2B%2B%20Implementations).
+
+The current implementation is not the best approach. One approach that is worth further research is UFTP that can be found
+[here](http://uftp-multicast.sourceforge.net/).
+
+
 
